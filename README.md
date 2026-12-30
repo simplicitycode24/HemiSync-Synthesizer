@@ -58,20 +58,32 @@ Alle drei Zeitprogramme starten die Audio-Engine automatisch, zeigen den aktuell
 
 ---
 
-## 🛠️ Technische Voraussetzungen (Wichtig!)
+## 🛠️ Anforderungen & Kopfhörer-Setup (Wichtig!)
 
-1. **Kabelgebundene Stereo-Kopfhörer (`3,5 mm` Klinke oder USB-DAC):** Zwingend erforderlich für echte akustische Kanaltrennung.
-2. **Kein Bluetooth:** Codecs wie SBC oder AAC nutzen *Joint-Stereo*-Kompression und zerstören die Kanaltrennung bei konstanten Sinustönen.
-3. **Windows-Audio-Check:** In den Windows-Soundeinstellungen **Mono-Audio** sowie sämtliche **Klangverbesserungen / Raumklang** (Windows Sonic, Dolby, Equalizer) deaktivieren.
-4. **Browser-Engine:** Nutzt automatisch Google Chrome oder das unter Windows 10/11 vorinstallierte Microsoft Edge im rahmenlosen App-Modus (`--app`).
+Für die **Frequency Following Response (FFR)** müssen linkes und rechtes Ohr akustisch komplett getrennte Signale erhalten. Alle wichtigen Einstellungen sind zusätzlich direkt in der App unter **🎧 Setup & How To** abrufbar:
+
+<img width="1027" height="847" alt="Screenshot 2026-12-30 164234" src="https://github.com/user-attachments/assets/fa26533b-fc21-4509-8b37-ebb9ae037112" />
+
+### 1. Hardware-Voraussetzungen
+* **Kabelgebundene Stereo-Kopfhörer (`3,5 mm` Klinke oder USB-DAC):** Zwingend erforderlich, damit linker und rechter Kanal ohne Übersprechen getrennt am Ohr ankommen.
+* **Kein Bluetooth verwenden:** Bluetooth-Codecs (SBC / AAC) komprimieren unterschiedliche linke und rechte Sinustöne per *Joint-Stereo* – das zerstört die Kanaltrennung und führt zu periodischem Pumpen oder Aussetzern.
+* **Keine Lautsprecher:** Im offenen Raum vermischen sich linker und rechter Schall bereits vor dem Ohr.
+
+### 2. Windows- & Soundkarten-Einstellungen
+* **Mono-Audio ausschalten:** Unter *Windows-Einstellungen → Barrierefreiheit → Audio* sicherstellen, dass „Mono-Audio“ deaktiviert ist.
+* **Klangverbesserungen & Raumklang deaktivieren:** Unter *System → Sound → Ausgabegerät* alle Effekte (Audioverbesserungen, Windows Sonic, Dolby, Equalizer) auf **Aus** stellen, damit Treiber-DSP konstante Sinustöne nicht wegregelt.
+* **Abtastrate:** `24 Bit / 48.000 Hz` im Windows-Soundgerät läuft 1:1 synchron mit der Browser-Audio-Engine.
+
+### 3. Systemvoraussetzungen & Browser-Engine
+* **Betriebssystem:** Windows 10 oder Windows 11 (keine Installation erforderlich).
+* **Browser-Engine:** Nutzt automatisch Google Chrome oder das vorinstallierte Microsoft Edge im rahmenlosen App-Modus (`--app`).
 
 ---
 
-## 🚀 Installation, Start & Kompilierung
+## 🚀 Installation & Start
 
-### Variante A: Fertige `.exe` starten (empfohlen)
+### Fertige `.exe` starten (empfohlen)
 Lade `HemiSync_Synthesizer.exe` aus den **[Releases](https://github.com/simplicitycode24/HemiSync-Synthesizer/releases/latest)** herunter und starte sie per Doppelklick. *(Falls Windows SmartScreen beim ersten Start meldet, dass die Datei unbekannt ist: **Weitere Informationen → Trotzdem ausführen**.)*
 
-### Variante B: PowerShell-Skript direkt ausführen
-```powershell
-powershell.exe -ExecutionPolicy Bypass -File .\HemiSync_Synthesizer.ps1
+## ⚠️ Haftungsausschluss
+Dieses Projekt ist ein privates Audio- und Frequenz-Experimentier-Tool und kein Medizinprodukt. Die Nutzung erfolgt auf eigene Gefahr. Nicht anwenden bei Epilepsie/Anfallsleiden oder während Tätigkeiten, die volle Aufmerksamkeit erfordern (z. B. Autofahren oder Bedienen von Maschinen).
