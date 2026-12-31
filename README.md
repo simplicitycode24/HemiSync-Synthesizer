@@ -4,7 +4,7 @@
 
 Portabler Mehrkanal-Binaural-Beat- & Hemi-Sync-Synthesizer für Windows (`48 kHz Web Audio API`) mit echter Links/Rechts-Kanaltrennung (`ChannelMergerNode`), 4 unabhängigen Sinus-Layern, 1/f Pink Noise und automatischen Session-Sequenzern.
 
-[![Download Release](https://img.shields.io/badge/Download-Windows_.exe_(v1.0.1)-28a745?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/simplicitycode24/HemiSync-Synthesizer/releases/latest)
+[![Download Release](https://img.shields.io/badge/Download-Windows_.exe_(v1.0.2)-28a745?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/simplicitycode24/HemiSync-Synthesizer/releases/latest)
 
 </div>
 
